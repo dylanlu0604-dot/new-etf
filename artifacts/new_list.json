@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-25T00:52:27.343071+08:00",
-  "as_of_date": "2026-11-25",
-  "moneydj_filter": "成立日期 >= 2026-08-17",
+  "generated_at": "2026-11-27T00:14:16.222549+08:00",
+  "as_of_date": "2026-11-27",
+  "moneydj_filter": "成立日期 >= 2026-08-19",
   "source": "moneydj-only",
   "crawler_warnings": [],
   "moneydj": [
