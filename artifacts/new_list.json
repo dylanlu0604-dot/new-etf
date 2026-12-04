@@ -1,10 +1,40 @@
 {
-  "generated_at": "2026-12-02T08:56:40.489049+08:00",
-  "as_of_date": "2026-12-02",
-  "moneydj_filter": "成立日期 >= 2026-08-24",
+  "generated_at": "2026-12-04T14:37:11.304030+08:00",
+  "as_of_date": "2026-12-04",
+  "moneydj_filter": "成立日期 >= 2026-08-26",
   "source": "moneydj-only",
   "crawler_warnings": [],
   "moneydj": [
+    {
+      "ticker": "00993B",
+      "name": "匯理A級公司債",
+      "established_date": "2026-12-02"
+    },
+    {
+      "ticker": "00423A",
+      "name": "主動聯博全球高息",
+      "established_date": "2026-12-01"
+    },
+    {
+      "ticker": "00425A",
+      "name": "主動聯博未來龍頭",
+      "established_date": "2026-12-01"
+    },
+    {
+      "ticker": "009830",
+      "name": "中信金屬及礦業",
+      "established_date": "2026-12-01"
+    },
+    {
+      "ticker": "00421A",
+      "name": "主動摩根日本鑫收",
+      "established_date": "2026-11-30"
+    },
+    {
+      "ticker": "00422A",
+      "name": "主動摩根歐洲鑫收",
+      "established_date": "2026-11-30"
+    },
     {
       "ticker": "009834",
       "name": "貝萊德世界黃金",
@@ -69,19 +99,15 @@
       "ticker": "00412A",
       "name": "主動安聯亞半導體",
       "established_date": "2026-09-23"
-    },
-    {
-      "ticker": "009827",
-      "name": "玉山未來全球算力",
-      "established_date": "2026-08-24"
-    },
-    {
-      "ticker": "009828",
-      "name": "中信台日韓PCB",
-      "established_date": "2026-08-24"
     }
   ],
   "new_list": [
+    "00993B",
+    "00423A",
+    "00425A",
+    "009830",
+    "00421A",
+    "00422A",
     "009834",
     "009835",
     "00419A",
@@ -94,8 +120,6 @@
     "00416A",
     "00415A",
     "00992B",
-    "00412A",
-    "009827",
-    "009828"
+    "00412A"
   ]
 }
