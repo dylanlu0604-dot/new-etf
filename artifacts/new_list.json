@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-11T05:51:09.901073+08:00",
-  "as_of_date": "2026-12-11",
-  "moneydj_filter": "成立日期 >= 2026-09-02",
+  "generated_at": "2026-12-16T09:50:19.012227+08:00",
+  "as_of_date": "2026-12-16",
+  "moneydj_filter": "成立日期 >= 2026-09-07",
   "source": "moneydj-only",
   "crawler_warnings": [],
   "moneydj": [
+    {
+      "ticker": "009836",
+      "name": "華南永昌娛樂科技",
+      "established_date": "2026-12-14"
+    },
     {
       "ticker": "00993B",
       "name": "匯理A級公司債",
@@ -102,6 +107,7 @@
     }
   ],
   "new_list": [
+    "009836",
     "00993B",
     "00423A",
     "00425A",
